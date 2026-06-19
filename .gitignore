@@ -1,0 +1,15 @@
+# API Keys and Secrets
+.env
+
+# Python Virtual Environments
+.venv/
+venv/
+env/
+
+# Python caching files
+__pycache__/
+*.pyc
+
+# IDE configs
+.vscode/
+.idea/
