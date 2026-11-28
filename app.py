@@ -1,4 +1,12 @@
+import os
 import streamlit as st
+
+# Load API keys from Streamlit Cloud Secrets
+for key in ["GOOGLE_API_KEY", "Tavily_API_KEY"]:
+    if key in st.secrets:
+        os.environ[key] = st.secrets[key]
+
+# Import pipeline only after loading secrets
 from pipeline import run_research_pipeline
 
 # Page Config
